@@ -1,0 +1,65 @@
+# Build directories
+build/
+build-*/
+out/
+out-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+
+# Compiled object files
+*.d
+*.dep
+*.mod
+*.cmd
+*.o
+*.obj
+*.lo
+*.slo
+
+# Compiled libraries
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.lai
+
+# Executables and bundles
+notes
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.elf
+*.map
+*.exp
+*.pdb
+*.idb
+*.DSYM/
+*.dSYM
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.swn
+
+# Editor directories and files
+.vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
